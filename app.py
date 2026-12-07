@@ -4,6 +4,6 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Pipeline Success1.0"
+    return "Pipeline Success2.0"
 
 app.run(host='0.0.0.0', port=5000)
